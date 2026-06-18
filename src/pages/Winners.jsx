@@ -17,15 +17,15 @@ function Winners() {
   return (
     <section className="min-h-screen flex items-center justify-center px-6 pt-24">
 
-      <div className="max-w-5xl mx-auto text-center">
+      <div className="max-w-5xl mx-auto">
 
-        <h1 className="text-5xl md:text-6xl font-bold text-cyan-400">
+        {/* <h1 className="text-5xl md:text-6xl font-bold text-cyan-400">
           Winners
-        </h1>
+        </h1> */}
 
-        <p className="text-slate-400 mt-5 text-lg">
-          Celebrating founders who stood out in pitch nights.
-        </p>
+        <h1 className="text-white mt-5 text-5xl md:text-7xl">
+          Celebrating founders who <span className=" text-cyan-300">stood out</span> in pitch nights.
+        </h1>
 
         <div className="mt-14 grid md:grid-cols-3 gap-6 text-left">
 

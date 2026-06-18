@@ -17,14 +17,14 @@ function Navbar() {
   return (
     <nav className="fixed top-0 left-0 w-full z-50 bg-slate-950/90 backdrop-blur-xl border-b border-slate-800">
       
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <div className="max-w-full mx-auto px-4  sm:px-6 h-16 flex items-center justify-around">
 
         {/* Logo */}
         <Link
           to="/"
-          className="text-lg md:text-2xl font-bold text-cyan-400"
+          className="text-lg md:text-2xl font-li text-cyan-400"
         >
-          Founders Live Nairobi
+          <h1>FOUNDERS LIVE NAIROBI</h1>
         </Link>
 
         {/* Desktop Menu */}
@@ -88,7 +88,7 @@ function Navbar() {
         {/* CTA */}
         <Link
           to="/events"
-          className="bg-cyan-500 hover:bg-cyan-400 text-slate-950 px-4 py-2 rounded-lg font-semibold transition text-sm"
+          className="w-40 text-center bg-cyan-500 hover:bg-cyan-200 text-slate-950 px-4 py-2 rounded-lg font-semibold transition text-sm"
         >
           Join Us
         </Link>

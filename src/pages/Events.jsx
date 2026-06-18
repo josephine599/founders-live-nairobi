@@ -25,9 +25,9 @@ function Events() {
           </p>
 
           <div className="mt-6 text-slate-300 space-y-2 text-lg">
-            <p>📅 27 August 2026</p>
-            <p>⏰ 6:00 PM - 9:00 PM</p>
-            <p>📍 Artcaffe Restaurant Britam</p>
+            <p>27 August 2026</p>
+            <p>6:00 PM - 9:00 PM</p>
+            <p>Artcaffe Restaurant Britam</p>
           </div>
 
           <div className="mt-8 flex flex-col sm:flex-row justify-center gap-4">
